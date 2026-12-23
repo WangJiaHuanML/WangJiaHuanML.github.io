@@ -14,8 +14,8 @@
 a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}
 nav,.bar,footer,.links{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
 nav,footer{font-size:14px;padding:20px 0;border-bottom:var(--line)}
-nav a{color:var(--ink)}nav b,footer span,.bar h2{margin-right:auto}
-nav b{letter-spacing:2px;color:var(--blue)}
+nav a{color:var(--ink)}footer span,.bar h2{margin-right:auto}
+nav{justify-content:flex-end}
 header{display:grid;grid-template-columns:1fr 177px;gap:7%;align-items:center;padding:55px 0}
 img{object-fit:cover;aspect-ratio:3/4;width:100%;height:auto;border-radius:6px}
 h1,h2{font:normal 54px/1.15 Georgia,serif;margin:0;color:var(--ink)}
@@ -37,7 +37,7 @@ section{display:grid;grid-template-columns:1fr 1fr;gap:6%;padding:44px 0;font-si
 #filters label{font-size:14px;cursor:pointer;padding:4px 8px;color:var(--ink)}
 input{accent-color:var(--blue);vertical-align:middle}
 @media(max-width:720px){
-nav{gap:12px;font-size:13px}nav b{letter-spacing:0}header{display:block;padding:32px 0}img{float:right;width:clamp(88px,26vw,120px);margin:0 0 12px 12px}h1{font-size:clamp(29px,7vw,42px)}h1 span{display:block;font-size:19px;margin-top:6px}
+nav{gap:12px;font-size:13px}nav{justify-content:center}header{display:block;padding:32px 0}img{float:right;width:clamp(88px,26vw,120px);margin:0 0 12px 12px}h1{font-size:clamp(29px,7vw,42px)}h1 span{display:block;font-size:19px;margin-top:6px}
 article,section{display:block}aside{margin-bottom:6px}aside span{display:inline;margin-left:7px}section h2{margin-top:28px}section{padding:4px 0 24px}button{padding:6px 9px}footer{gap:12px}#filters button{font-size:13px;padding:7px}#filters div+div{border-top:var(--line);padding-top:8px}}
 @media(max-width:360px){#filters button{white-space:normal}}
 #note{font-size:14px;color:#576676}
@@ -49,7 +49,7 @@ article,aside span,h1 span,#count,#note,button{color:#bdcbd8}
 button:hover{background:#263946}button[aria-pressed=true]{background:var(--blue);color:#112431}
 }
 </style>
-<nav id="top"><b>JW / NUDT</b><a href="#papers">Publications</a><a href="#service">Service</a><a href="#contact">Contact</a></nav>
+<nav id="top"><a href="#papers">Publications</a><a href="#service">Service</a><a href="#contact">Contact</a></nav>
 <header>
 <img style="grid-column:2;grid-row:1" width="177" height="236" src="files/profile.png" onerror="this.onerror=null;this.src='https://wangjiahuanml.github.io/files/profile.png'" alt="Jiahuan Wang">
 <div><h1>Jiahuan Wang <span lang="zh">王佳欢</span></h1>
@@ -95,6 +95,8 @@ button:hover{background:#263946}button[aria-pressed=true]{background:var(--blue)
 <div class="links"><a href='https://ojs.aaai.org/index.php/AAAI/article/view/29477'>Paper</a></div></div></article>
 <article data-topics="gen" data-first data-published><aside>AAAI<span>2023</span></aside><div><h3>Stability-based Generalization Analysis for Pointwise and Pairwise Learning</h3><strong>Jiahuan Wang</strong>, Jun Chen, <a href="https://chenhongml.github.io">Hong Chen</a>, Bin Gu, Weifu Li, Xin Tang
 <div class="links"><a href='https://ojs.aaai.org/index.php/AAAI/article/view/26205'>Paper</a></div></div></article>
+<article data-topics="fed gen"><aside>Preprint<span>2026</span></aside><div><h3>Federated Learning Methods for Partial Differential Equations: A Survey of Sharing and Generalization</h3><a href="https://nudtpingluo.github.io/">Ping Luo</a>, <strong>Jiahuan Wang</strong>, Ziqing Wen, Dongsheng Li, Tao Sun
+<div class="links"><a href="https://nudtpingluo.github.io/files/federated-pde-survey-v1.pdf">PDF</a></div></div></article>
 <article data-topics="opt llm" data-first><aside>Manuscript</aside><div><h3>A Stationary Dynamics Perspective on LoRA+: Theory and Evidence for Learning-Rate Ratios in Low-Rank Adaptation</h3><strong>Jiahuan Wang</strong>, Ziqing Wen, <a href="https://nudtpingluo.github.io/">Ping Luo</a>, Junlin Zeng, Dongsheng Li, Tao Sun
 <div class="links"></div></div></article>
 <article data-topics="gen fed" data-first><aside>Manuscript</aside><div><h3>Unveiling High-Probability Generalization in Decentralized SGD</h3><strong>Jiahuan Wang</strong>, <a href="https://nudtpingluo.github.io/">Ping Luo</a>, Ziqing Wen, Dongsheng Li, Tao Sun
